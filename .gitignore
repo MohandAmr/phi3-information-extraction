@@ -1,0 +1,9 @@
+.env
+index/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.streamlit/secrets.toml
+finetune/phi3-jobposting-lora/
